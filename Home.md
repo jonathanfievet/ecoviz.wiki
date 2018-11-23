@@ -4,8 +4,9 @@ We are a team composed of 5 students from the University Toulouse 2 Jean-Jaurès
 
 ## Stakeholders list
 
-- Product owners: Gaël Blondelle
+- Product owners: Gaël Blondelle, Philippe Krief
 - Team members: Jonathan Fievet (Scrum Master), Maxime Bouveron, Manon Camboulives, Jérémy Le Nevé, Fabien Ricard
+- Student Teacher: Benoît Combemale
 - Technical support: Anas Abouzahra
 - Communication: F. Pugeault
 - Quality: S. Motet
