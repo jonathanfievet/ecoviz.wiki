@@ -5,6 +5,7 @@
 - The DevTeam will estimate the other stories based on the reference one.
 - The DevTeam will estimate its velocity (the number of story points the team can manage in one sprint).
 - The Backlog is ready!
+- Add a commit restriction on develop, master and release branches.
 
 ## Sprints launch
 
@@ -17,4 +18,4 @@
 
 ## During the sprint
 
-- At the beginning of every 4 hours of work, the DevTeam meet to talk about their previous tasks and the next ones (agile meeting).
+- At the beginning of every 4 hours of work, the DevTeam meet to talk about their previous tasks and the next ones (daily meeting).
