@@ -41,7 +41,7 @@ Initialy, we have the following branches :
 - Done
 - Closed
 
-## 5. Calendar organization
+## 5. Schedule
 
 Since the project last only one week, we agreed on the following organization : 
 - For us, 1 day is 1 agile week. 
