@@ -46,4 +46,4 @@ Initialy, we have the following branches :
 Since the project last only one week, we agreed on the following organization : 
 - For us, 1 day is 1 agile week. 
 - So one sprint -> 2 weeks.
-- 1/2 day is an agile day --> daily meeting at the beginning of every 4 hours.
+- 1/2 day is an agile day -> daily meeting at the beginning of every 4 hours.
