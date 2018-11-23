@@ -7,7 +7,7 @@
 - The Backlog is ready!
 - Add merge restrictions on develop, master and release branches.
 
-## Sprints launch
+## Sprints timeline
 
 - The DevTeam selects stories based on their priorities (highest) and their story points (lower). The sum of every story points must not exceed the velocity of the team.
 - Development ...
