@@ -1,4 +1,8 @@
-# Team Set Up
+## Tools
+
+- Travis : https://travis-ci.org/jonathanfievet/ecoviz
+- SonarQube : https://sonarcloud.io/organizations/jonathanfievet-github/projects
+- Waffle : https://waffle.io/jonathanfievet/ecoviz
 
 ## 1. Developement IDE
 
@@ -42,9 +46,3 @@ Initialy, we have the following branches :
 - To Review
 - Done
 - Closed
-
-## 5. Tools
-
-- Travis : https://travis-ci.org/jonathanfievet/ecoviz
-- SonarQube : https://sonarcloud.io/organizations/jonathanfievet-github/projects
-- Waffle : https://waffle.io/jonathanfievet/ecoviz
