@@ -1,6 +1,6 @@
 ## 1. Developement IDE
 
-- Back : Eclipse (Che maybe ?)
+- Back : Eclipse
 - Front : VSCode
 
 ## 2. Git Flow step
