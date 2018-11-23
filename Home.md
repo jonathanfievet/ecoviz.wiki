@@ -4,12 +4,13 @@ We are a team composed of 5 students from the University Toulouse 2 Jean-Jaurès
 
 ## Scrum Team
 
-- Product owner: Gaël Blondelle (Philippe Krief alternative)
+- Product owner: Gaël Blondelle
 - Scrum Master: Jonathan Fievet 
 - Development team: Maxime Bouveron, Manon Camboulives, Jonathan Fievet, Jérémy Le Nevé, Fabien Ricard
 
 ## Stakeholders list
 
+- Eclipse Organization contact: Philippe Krief
 - Student Teacher: Benoît Combemale
 - Technical support: Anas Abouzahra
 - Communication: F. Pugeault
