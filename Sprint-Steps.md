@@ -5,7 +5,7 @@
 - The DevTeam will estimate the other stories based on the reference one.
 - The DevTeam will estimate its velocity (the number of story points the team can manage in one sprint).
 - The Backlog is ready!
-- Add push restrictions on develop, master and release branches.
+- Add merge restrictions on develop, master and release branches.
 
 ## Sprints launch
 
