@@ -14,3 +14,9 @@ We are a team composed of 5 students from the University Toulouse 2 Jean-Jaurès
 - Technical support: Anas Abouzahra
 - Communication: F. Pugeault
 - Quality: S. Motet
+
+## Tools
+
+- Travis : https://travis-ci.org/jonathanfievet/ecoviz
+- SonarQube : https://sonarcloud.io/organizations/jonathanfievet-github/projects
+- Waffle : https://waffle.io/jonathanfievet/ecoviz
