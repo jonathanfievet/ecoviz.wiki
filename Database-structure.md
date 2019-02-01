@@ -1,5 +1,3 @@
-# Structure of the EcoViz database
-
 The database is a *MongoDB* database.
 
 ## Entity list
