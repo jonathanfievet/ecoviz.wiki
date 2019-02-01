@@ -1,12 +1,12 @@
-# Structure de la base EcoViz
+# Structure of the EcoViz database
 
-La base de données est de type *MongoDB*.
+The database is a *MongoDB* database.
 
-## Liste des entités
+## Entity list
 
 ### Location 
 
-| Nom du champ  | Type     |
+| Field name    | Type     |
 | :------------ |:---------|
 | id            | String   |
 | street        | String   | 
@@ -18,26 +18,25 @@ La base de données est de type *MongoDB*.
 
 ### Tag 
 
-| Nom du champ  | Type     |
+| Field name    | Type     |
 | :------------ |:---------|
 | id            | String   | 
 | name          | String   |
 
 ### User 
 
-| Nom du champ  | Type                  |
+| Field name    | Type                  |
 | :------------ |:----------------------|
 | id            | String                | 
 | username      | String                |
 | password      | String `(encrypted)`  | 
 | roles         | String[]              |
 
-Je suppose que `roles` est un array de chaînes de caractères brut 
-(sans se baser sur une Enum).
+The `roles` field may be an array of raw String (not based on an Enum).
 
 ### Organization
 
-| Nom du champ  | Type     |
+| Field name    | Type     |
 | :------------ |:---------|
 | id            | String   | 
 | name          | String   |
@@ -45,6 +44,5 @@ Je suppose que `roles` est un array de chaînes de caractères brut
 | locations     | String[] |
 | tags          | String[] |
 
-Je suppose que `locations` et `tags` sont des array
-contenant les `id` des entités `Location` et `Tag`.
+The `locations` and `tags` fields might be array of `Location`'s `id` and `Tag`'s `id`.
 
