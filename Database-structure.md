@@ -1,6 +1,51 @@
 The database is a *MongoDB* database.
 
-## Entity list
+## Collection list
+
+### Organization (`organizations`)
+
+```JSON
+{
+  "_id": "",
+  "name": "",
+  "description": "",
+  "locations": [
+    
+  ],
+  "localisations": [
+    {
+      "street": "",
+      "city": "",
+      "zipCode": "",
+      "country": "",
+      "longitude": 0,
+      "latitude": 0
+    }
+  ],
+  "tags": [
+    {
+      "id": "",
+      "name": ""
+    }
+  ]
+}
+```
+
+### User (`users`)
+
+```JSON
+{
+  "_id": "",
+  "username": "",
+  "password": "",
+  "roles": [
+      "role",
+      "role"
+  ]
+}
+```
+
+## Previous architecture guess
 
 ### Location 
 
