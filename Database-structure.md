@@ -10,9 +10,6 @@ The database is a *MongoDB* database.
   "name": "",
   "description": "",
   "locations": [
-    
-  ],
-  "localisations": [
     {
       "street": "",
       "city": "",
