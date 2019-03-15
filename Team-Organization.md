@@ -37,13 +37,12 @@ Initialy, we have the following branches :
 - Backlog
 - To Do
 - In Progress
-- To Review
+- To Validate
 - Done
-- Closed
 
 ## 5. Schedule
 
 Since the project last only one week, we agreed on the following organization : 
 - For us, 1 day is 1 agile week. 
-- So one sprint -> 2 weeks.
+- So one sprint -> 2 or 3 weeks.
 - 1/2 day is an agile day -> daily meeting at the beginning of every 4 hours.
